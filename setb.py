@@ -12,7 +12,7 @@ print("Consonants = ", c)'''
     
 
 
-r1 = int(input("Rows of A: "))
+'''r1 = int(input("Rows of A: "))
 c1 = int(input("Columns of A: "))
 
 A = []
@@ -42,4 +42,19 @@ else:
 
     print("Result:")
     for i in C:
-        print(i)
+        print(i)'''
+
+
+
+
+a = list(map(int, input("Enter first list: ").split()))
+b = list(map(int, input("Enter second list: ").split()))
+
+common = []
+
+for i in a:
+    if i in b and i not in common:
+        common.append(i)
+
+print("Common elements:", common)
+print("Count:", len(common))
